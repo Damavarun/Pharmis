@@ -25,4 +25,13 @@ npm run dev
 
 
 
-
+# dir
+```
+Pharmis
+ ├ src
+ ├ server
+ ├ supabase
+ ├ package.json
+ ├ tailwind.config.js
+ └ README.md
+ ```
